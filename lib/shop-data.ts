@@ -1,9 +1,9 @@
 export const shop = {
   name: 'Vulindlela Supermark',
-  phoneDisplay: '+263 7X XXX XXXX',
-  email: 'your-email@example.com',
-  address: ['Vulindlela', 'Bulawayo', 'Zimbabwe'],
-  whatsappNumber: '263000000000',
+  phoneDisplay: '+263 773 432 848',
+  email: 'SaJunior@vulidlela.co.zw',
+  address: ['Vulindlela', 'Tshabalala', 'Bulawayo'],
+  whatsappNumber: '263773432848',
 } as const
 
 export function whatsappLink(message?: string) {
